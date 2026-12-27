@@ -1,0 +1,39 @@
+body {
+  font-family: Arial;
+  max-width: 320px;
+  margin: 40px auto;
+  padding: 0 16px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background: #1d4ed8;
+  color: white;
+  cursor: pointer;
+  
+}
+#bagi {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background: green;
+  color: white;
+  cursor: pointer;
+}
+#hasil {
+  font-size: 28px;
+  font-weight: bold;
+}
